@@ -1,0 +1,7 @@
+interface:
+  display_name: "Use usql"
+  short_description: "Manage PostgreSQL servers and discover databases securely"
+  default_prompt: "Use $use-usql to configure a PostgreSQL server profile securely, discover its databases, and run a query against the database I specify."
+
+policy:
+  allow_implicit_invocation: true

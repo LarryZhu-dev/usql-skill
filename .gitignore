@@ -1,0 +1,8 @@
+scripts/tui/node_modules/
+scripts/**/__pycache__/
+scripts/**/*.pyc
+profiles.json
+**/profiles.json
+*.tmp
+*.log
+.DS_Store
